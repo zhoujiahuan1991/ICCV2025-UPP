@@ -10,7 +10,6 @@ import open3d
 import torch
 from extensions.chamfer_dist import ChamferDistanceL1, ChamferDistanceL2
 import os
-import emd
 
 class Metrics(object):
     ITEMS = [{

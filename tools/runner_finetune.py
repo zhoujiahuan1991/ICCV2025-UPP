@@ -6,7 +6,6 @@ import time
 from utils.logger import *
 from utils.AverageMeter import AverageMeter
 import os
-import ipdb
 import numpy as np
 import cv2
 from pointnet2_ops import pointnet2_utils

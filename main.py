@@ -1,8 +1,6 @@
 import os
 os.environ['OMP_NUM_THREADS']='5'
 os.environ['MKL_NUM_THREADS']='5'
-os.environ['CUDA_VISIBLE_DEVICES'] = '0'
-os.environ["CUDA_LAUNCH_BLOCKING"] = '1'
 from tools import pretrain_run_net as pretrain
 from tools import finetune_run_net as finetune
 from tools import finetune_test_run_net, module_tune_test_run_net
