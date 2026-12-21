@@ -6,7 +6,6 @@ import time
 from utils.logger import *
 from utils.AverageMeter import AverageMeter
 import os
-import ipdb
 import numpy as np
 from datasets import data_transforms
 import cv2

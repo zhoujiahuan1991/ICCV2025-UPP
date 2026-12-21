@@ -48,12 +48,12 @@ The pre-trained backbone checkpoints used in our paper are provided below.
 
 Create a conda environment and install basic dependencies:
 ```bash
-git clone git@github.com:zhoujiahuan1991/ICML2025-GAPrompt.git
-cd ICML2025-GAPrompt
+git clone https://github.com/zhoujiahuan1991/ICCV2025-UPP.git
+cd ICCV2025-UPP
 
 # Not necessary
-conda create -n gaprompt python=3.9
-conda activate gaprompt
+conda create -n upp python=3.9
+conda activate upp
 
 # Install the corresponding versions of Torch and TorchVision; other compatible versions are also acceptable.
 pip install torch==1.13.1+cu116 torchvision==0.14.1+cu116 --extra-index-url https://download.pytorch.org/whl/cu116
@@ -68,6 +68,7 @@ pip install .
 
 cd ../emd
 pip install .
+cd ../..
 
 # PointNet++
 pip install "git+https://github.com/erikwijmans/Pointnet2_PyTorch.git#egg=pointnet2_ops&subdirectory=pointnet2_ops_lib"
@@ -81,7 +82,7 @@ For pre-training and fine-tuning, please follow [DATASET.md](https://github.com/
 
 The final directory structure should be:
 ```
-│ICML2025-GAPrompt/
+│ICCV2025-UPP/
 ├──cfgs/
 ├──datasets/
 ├──data/
@@ -130,4 +131,3 @@ If you find our paper and code useful in your research, please consider giving a
 
 ## Acknowledgement
 This repo benefits from [Point-BERT](https://github.com/lulutang0608/Point-BERT), [Point-MAE](https://github.com/Pang-Yatian/Point-MAE), [ReCon](https://github.com/qizekun/ReCon), [PointFEMAE](https://github.com/zyh16143998882/AAAI24-PointFEMAE), [IDPT](https://github.com/zyh16143998882/ICCV23-IDPT), [DAPT](https://github.com/LMD0311/DAPT), and [Point-PEFT](https://github.com/Ivan-Tang-3D/Point-PEFT). Thanks for their wonderful works.
-

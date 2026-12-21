@@ -6,7 +6,6 @@ from timm.models.layers import DropPath, trunc_normal_
 import numpy as np
 from .build import MODELS
 from utils import misc
-import ipdb
 from utils.checkpoint import get_missing_parameters_message, get_unexpected_parameters_message
 from utils.logger import *
 from .modules import square_distance, index_points
@@ -15,8 +14,7 @@ import matplotlib.pyplot as plt
 from mpl_toolkits.mplot3d import Axes3D
 from knn_cuda import KNN
 from extensions.chamfer_dist import ChamferDistanceL1, ChamferDistanceL2
-import emd 
-from .Point_MAE_unify import Group, propagate
+from .point_geometry import Group, propagate
 import pytorch3d.ops
 from .Point_MAE_pretask_dev import Block, RectifyPrompter, TransformerDecoder
 

@@ -6,7 +6,6 @@ from timm.models.layers import DropPath, trunc_normal_
 import numpy as np
 from .build import MODELS
 from utils import misc
-import ipdb
 from utils.checkpoint import get_missing_parameters_message, get_unexpected_parameters_message
 from utils.logger import *
 from .modules import square_distance, index_points
